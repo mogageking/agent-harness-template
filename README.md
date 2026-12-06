@@ -1,3 +1,5 @@
+Built and operated by a solo builder with Grok Bot as the AI director, Codex as the implementer, and Claude as the reviewer.
+
 # agent-harness-template
 
 A small Python 3.11 standard-library showcase for a local multi-agent workflow. It combines a resumable step graph, observation checks, and an append-only relay for `lead`, `worker-a`, `worker-b`, and `reviewer`.
